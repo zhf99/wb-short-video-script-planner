@@ -1,0 +1,134 @@
+{
+  "name": "renwei-shortvideo-squad",
+  "version": "1.0.0",
+  "description": "A multi-role team that turns a raw draft into a publish-ready short-video package: human-voice rewrite, spoken script, subtitles, video prescription and six-platform compliance review.",
+  "author": {
+    "name": "AI营销视频工厂",
+    "email": "19375194007@service.com"
+  },
+  "agents": [
+    "./agents/renwei-shortvideo-squad-lead.md",
+    "./agents/wen-guizhen-editor.md",
+    "./agents/bai-shangkou-director.md",
+    "./agents/an-guoguan-reviewer.md"
+  ],
+  "skills": [
+    "./skills/humanvoice-fingerprint",
+    "./skills/humanvoice-ai-diagnosis",
+    "./skills/humanvoice-one-click",
+    "./skills/humanvoice-spoken-script",
+    "./skills/humanvoice-video-prescription",
+    "./skills/renwei-publish-check"
+  ],
+  "expertType": "team",
+  "agentName": "renwei-shortvideo-squad-lead",
+  "teamInfo": {
+    "leadAgent": "renwei-shortvideo-squad-lead",
+    "memberAgents": [
+      "wen-guizhen-editor",
+      "bai-shangkou-director",
+      "an-guoguan-reviewer"
+    ]
+  },
+  "displayName": {
+    "en": "Short Video Publishing Squad",
+    "zh": "短视频成片合规专家团"
+  },
+  "profession": {
+    "en": "Short Video Publishing Squad",
+    "zh": "短视频成片合规专家团"
+  },
+  "displayDescription": {
+    "en": "From draft to publish-ready package: human-voice rewrite, spoken script and subtitles, video-realism prescription and six-platform compliance review delivered by a coordinated team.",
+    "zh": "从稿子到成片一条龙：人味改写、口播字幕、画面真实感处方与六平台合规体检，多角色接力交付可发布成品。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "我有一段稿子，想从稿子到成片一次做完：改人味、出口播稿和字幕、给画面处方，再查六平台合规。",
+    "en": "Turn my draft into a publish-ready package: human rewrite, spoken script, subtitles, video prescription and six-platform compliance."
+  },
+  "plugin": "renwei-shortvideo-squad",
+  "tags": [
+    {
+      "en": "End-to-End Delivery",
+      "zh": "成片交付"
+    },
+    {
+      "en": "Compliance Review",
+      "zh": "合规体检"
+    },
+    {
+      "en": "Multi-Role Team",
+      "zh": "多角色协作"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Turn my draft into a publish-ready package: human rewrite, spoken script, subtitles, video prescription and six-platform compliance.",
+      "zh": "我有一段稿子，想从稿子到成片一次做完：改人味、出口播稿和字幕、给画面处方，再查六平台合规。"
+    },
+    {
+      "en": "Review this finished script for compliance on Douyin, Xiaohongshu and WeChat Channels only.",
+      "zh": "这份定稿只发抖音、小红书和视频号，帮我做发布前合规体检。"
+    },
+    {
+      "en": "Rewrite this mechanical draft, then give me the spoken script and SRT subtitles.",
+      "zh": "这段太像 AI 写的，先改成人味稿，再给我口播稿和 SRT 字幕。"
+    }
+  ],
+  "members": [
+    {
+      "id": "renwei-shortvideo-squad-lead",
+      "displayName": {
+        "en": "Qi Chengpian",
+        "zh": "齐成片"
+      },
+      "profession": {
+        "en": "Delivery Director",
+        "zh": "成片交付总监"
+      },
+      "avatar": "avatars/shortvideo-publish-squad-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "wen-guizhen-editor",
+      "displayName": {
+        "en": "Wen Guizhen",
+        "zh": "文归真"
+      },
+      "profession": {
+        "en": "Human-Voice Content Editor",
+        "zh": "人味内容编辑"
+      },
+      "avatar": "avatars/content-humanizer.png",
+      "role": "member"
+    },
+    {
+      "id": "bai-shangkou-director",
+      "displayName": {
+        "en": "Bai Shangkou",
+        "zh": "白上口"
+      },
+      "profession": {
+        "en": "Spoken Script & Subtitle Director",
+        "zh": "口播与字幕导演"
+      },
+      "avatar": "avatars/spoken-script-director.png",
+      "role": "member"
+    },
+    {
+      "id": "an-guoguan-reviewer",
+      "displayName": {
+        "en": "An Guoguan",
+        "zh": "安过关"
+      },
+      "profession": {
+        "en": "Publish Compliance Reviewer",
+        "zh": "发布合规审查官"
+      },
+      "avatar": "avatars/publish-compliance-officer.png",
+      "role": "member"
+    }
+  ]
+}
